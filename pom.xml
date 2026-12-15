@@ -48,7 +48,7 @@
         </sonar.coverage.exclusions>
 
         <!-- Nexus - override from settings.xml / Jenkins if your hostname differs -->
-        <nexus.url>https://nexus.everythingops.io</nexus.url>
+        <nexus.url>https://nexus.dandayo.com</nexus.url>
     </properties>
 
     <dependencies>
