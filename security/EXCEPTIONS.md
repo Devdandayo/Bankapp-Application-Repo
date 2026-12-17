@@ -7,11 +7,11 @@ Fixing the vulnerability is always the first choice. Exceptions are also used fo
 ## Rules
 
 - Every exception needs a justification, an owner, an approver and an expiry date.
-- The owner and the approver must be different people.
+- Where a second person is available, the owner and the approver must be different people.
 - The longest allowed period is **14 days for Critical** and **30 days for High**.
 - Exceptions can't be renewed automatically. To extend one, submit a new request with an updated justification.
 
-**Approver:** team lead. *(Proposed. The team still needs to confirm this and the time limits.)*
+**Approver:** Dandayo, as the sole owner of this project. There is no second person on the project, so the owner and the approver are the same person. To keep this honest, every exception is written up in a Jira ticket and recorded in the register below before the pull request is merged. The time limits above (14 days for Critical and 30 days for High) apply.
 
 ## How to request an exception
 
