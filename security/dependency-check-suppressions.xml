@@ -6,7 +6,7 @@
 
   Example:
 
-  <suppress until="2026-12-15Z">
+  <suppress until="2026-12-31Z">
     <notes>EX-001. Owner: name. Why: reason. Jira: CT-00.</notes>
     <packageUrl regex="true">^pkg:maven/com\.example/library@.*$</packageUrl>
     <cve>CVE-0000-00000</cve>
