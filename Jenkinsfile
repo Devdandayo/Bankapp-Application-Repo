@@ -72,6 +72,7 @@ pipeline {
         TRIVY_SEVERITY        = 'HIGH,CRITICAL'
         TRIVY_CACHE_DIR       = '/var/lib/jenkins/trivy-cache'   // persists across cleanWs()
         DC_FAIL_CVSS          = '7'                      // Dependency-Check: fail on CVSS 7.0+ (HIGH and CRITICAL)
+        MAVEN_OPTS            = '-Xmx2g'                 // Dependency-Check needs more heap for the NVD download
 
         // Deploy targets, looked up at deploy time (no IPs or endpoints hard-coded)
         AWS_REGION            = 'ap-southeast-2'
