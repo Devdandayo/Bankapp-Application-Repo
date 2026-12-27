@@ -25,6 +25,7 @@
 
         <!-- Dependency versions -->
         <springdoc.version>3.2.0</springdoc.version>
+        <tomcat.version>11.0.29</tomcat.version>
         <jacoco.version>0.8.12</jacoco.version>
         <sonar-maven-plugin.version>4.0.0.4121</sonar-maven-plugin.version>
         <owasp-dependency-check.version>12.1.0</owasp-dependency-check.version>
