@@ -13,4 +13,10 @@
   </suppress>
 -->
 <suppressions xmlns="https://jeremylong.github.io/DependencyCheck/dependency-suppression.1.3.xsd">
+
+    <suppress until="2027-01-26Z">
+        <notes>False positive. CVE-2025-7962 affects Jakarta Mail before 2.0.2 (SMTP injection). The flagged jar is angus-activation 2.0.3, not a mail library. The CPE match to angus_mail has Low confidence. Owner and approver: Dandayo. Review by 2027-01-26.</notes>
+        <packageUrl regex="true">^pkg:maven/org\.eclipse\.angus/angus-activation@.*$</packageUrl>
+        <cve>CVE-2025-7962</cve>
+    </suppress>
 </suppressions>
